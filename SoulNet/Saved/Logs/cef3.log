@@ -1,0 +1,19 @@
+[15320:7940:1207/124855.669:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[15320:7940:1207/124856.584:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[25100:4080:1207/124916.571:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[25100:25980:1207/124916.732:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[25100:25980:1207/124916.733:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[25100:25980:1207/124916.737:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[15320:21404:1207/124917.588:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[27344:8396:1207/124921.064:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27344:12848:1207/124921.283:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27344:12848:1207/124921.283:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27344:12848:1207/124921.284:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27344:8396:1207/124926.907:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[25100:5364:1207/125139.495:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-4CF438343AC3705B7D1E30E7A0C0F5C1 will be ignored
+[22432:4036:1207/125140.160:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[15320:7940:1207/130345.259:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
