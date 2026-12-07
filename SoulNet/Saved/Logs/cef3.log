@@ -1,19 +1,13 @@
-[15320:7940:1207/124855.669:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[15320:7940:1207/124856.584:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[25100:4080:1207/124916.571:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[25100:25980:1207/124916.732:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[25100:25980:1207/124916.733:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[25100:25980:1207/124916.737:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
-[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
-[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
-[15320:7940:1207/124917.471:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
-[15320:21404:1207/124917.588:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
-[27344:8396:1207/124921.064:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[27344:12848:1207/124921.283:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[27344:12848:1207/124921.283:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[27344:12848:1207/124921.284:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[27344:8396:1207/124926.907:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[25100:5364:1207/125139.495:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-4CF438343AC3705B7D1E30E7A0C0F5C1 will be ignored
-[22432:4036:1207/125140.160:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[15320:7940:1207/130345.259:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[35832:37012:1207/190400.417:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[35832:37012:1207/190400.593:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[35832:30088:1207/190400.656:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[35832:37012:1207/190400.766:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[35832:35372:1207/190412.085:WARNING:leveldb_database.cc(141)] Unable to open E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[35832:35372:1207/190412.356:WARNING:leveldb_database.cc(141)] Unable to open E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[35832:35372:1207/190412.418:WARNING:leveldb_database.cc(141)] Unable to open E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[35832:35372:1207/190412.427:WARNING:leveldb_database.cc(141)] Unable to open E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\EXTERNAL_USB\GameDevRepoWintwer2026\SoulNet\SoulNet\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[35832:37012:1207/190413.398:ERROR:device_event_log_impl.cc(196)] [19:04:13.391] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[35832:32812:1207/190413.508:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[35832:32812:1207/190413.518:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[23728:32440:1207/190414.308:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-F10655E902F35A2E499B743A02B7AF8F will be ignored
+[35832:37012:1207/190530.029:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
